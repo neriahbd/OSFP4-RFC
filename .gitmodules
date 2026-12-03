@@ -1,0 +1,12 @@
+[submodule "forks/llm-compressor"]
+	path = forks/llm-compressor
+	url = https://github.com/orimeirgit/llm-compressor-for-osfp4.git
+	branch = osfp4-diagonal-transform
+[submodule "forks/compressed-tensors"]
+	path = forks/compressed-tensors
+	url = https://github.com/orimeirgit/compressed-tensors-for-osfp4.git
+	branch = osfp4-diagonal-transform
+[submodule "forks/vllm"]
+	path = forks/vllm
+	url = https://github.com/neriahbd/vllm-for-osfp4.git
+	branch = osfp4-diagonal-transform
