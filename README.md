@@ -15,8 +15,8 @@ Use Linux x86-64 with one NVFP4-capable Blackwell GPU, a CUDA 13.0 development t
 Use a GitHub account with read access to this private repository and a Hugging Face account with approved access to [Llama 3.1 8B Instruct](https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct).
 
 ```bash
-git clone --recurse-submodules https://github.com/neriahbd/osfp4-rfc-3412.git
-cd osfp4-rfc-3412
+git clone --recurse-submodules https://github.com/neriahbd/OSFP4-RFC.git
+cd OSFP4-RFC
 git submodule status
 nvidia-smi
 nvcc --version
