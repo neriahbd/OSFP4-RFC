@@ -1,12 +1,12 @@
 # Run OSFP4 with LLM Compressor, compressed-tensors, and vLLM
 
-Calibrate Llama 3.1 8B Instruct, export an NVFP4 checkpoint, and serve it on one NVIDIA Blackwell GPU. This repository pins the three `osfp4-diagonal-transform` forks used for the first published accuracy table in [LLM Compressor RFC #3412, design note](https://github.com/vllm-project/llm-compressor/issues/3412#issuecomment-6629774361).
+Calibrate Llama 3.1 8B Instruct, export an NVFP4 checkpoint, and serve it on one NVIDIA Blackwell GPU. Each submodule pins the commit on its fork’s `osfp4-diagonal-transform` branch used for the first published accuracy table in [LLM Compressor RFC #3412, design note](https://github.com/vllm-project/llm-compressor/issues/3412#issuecomment-6629774361).
 
-| Fork | Pinned commit | Role |
-| --- | --- | --- |
-| orimeirgit/llm-compressor-for-osfp4 | [39c2bd5a](https://github.com/orimeirgit/llm-compressor-for-osfp4/tree/39c2bd5a073fc6eb4a0c8f846e05ed5fb92f8eb0) | Runs the OSFP4 modifier and optimizes smoothing and block scales. |
-| orimeirgit/compressed-tensors-for-osfp4 | [30d017ee](https://github.com/orimeirgit/compressed-tensors-for-osfp4/tree/30d017eec16e3d365be66017cbc1a57782ff7bcb) | Serializes explicit input scales as diagonal transforms. |
-| neriahbd/vllm-for-osfp4 | [276a5918](https://github.com/neriahbd/vllm-for-osfp4/tree/276a59186a530a0fae0aeae8d84018b48ae79a2b) | Loads those scales and applies them during inference. |
+| Fork | Branch | Pinned commit | Role |
+| --- | --- | --- | --- |
+| orimeirgit/llm-compressor-for-osfp4 | [`osfp4-diagonal-transform`](https://github.com/orimeirgit/llm-compressor-for-osfp4/tree/osfp4-diagonal-transform) | [39c2bd5a](https://github.com/orimeirgit/llm-compressor-for-osfp4/tree/39c2bd5a073fc6eb4a0c8f846e05ed5fb92f8eb0) | Runs the OSFP4 modifier and optimizes smoothing and block scales. |
+| orimeirgit/compressed-tensors-for-osfp4 | [`osfp4-diagonal-transform`](https://github.com/orimeirgit/compressed-tensors-for-osfp4/tree/osfp4-diagonal-transform) | [30d017ee](https://github.com/orimeirgit/compressed-tensors-for-osfp4/tree/30d017eec16e3d365be66017cbc1a57782ff7bcb) | Serializes explicit input scales as diagonal transforms. |
+| neriahbd/vllm-for-osfp4 | [`osfp4-diagonal-transform`](https://github.com/neriahbd/vllm-for-osfp4/tree/osfp4-diagonal-transform) | [276a5918](https://github.com/neriahbd/vllm-for-osfp4/tree/276a59186a530a0fae0aeae8d84018b48ae79a2b) | Loads those scales and applies them during inference. |
 
 ## 1. Prepare the GPU host
 
